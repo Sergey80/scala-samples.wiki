@@ -42,5 +42,5 @@ The interesting part for me was that there is code - algebra of the domain - the
 
  I think that using _property based testing_ (with `forAll` and such) should come first as one describes the laws of the domain. The last (second) that should come to mind is to write manual unit test. By far `forAll` with _generators_.
 
-Basically it's primary school math in action n+m = m+n; n+m-n = m. Where n, m is whatever. Where whatever depends on generators. For known types Int, String, Date - scalatest comes with predefined generators. So we can safe time concentration on the model testing. Quite nice I think.
+Basically it's primary school math in action n+m = m+n; n+m-n = m. Where n, m is whatever. Where whatever depends on generators. For known types Int, String, Date - scalatest comes with predefined generators. So we can save time - concentration on the model testing. Quite nice I think.
 
